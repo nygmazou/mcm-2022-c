@@ -1,0 +1,15 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 环境与编辑器
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 运行产物（是否入库待定，见 docs/REQUIREMENTS.md）
+# results/
