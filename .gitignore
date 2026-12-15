@@ -11,5 +11,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# 运行产物（是否入库待定，见 docs/REQUIREMENTS.md）
-# results/
+# 运行产物：可由 python -m src.pipeline 重新生成，不入库
+results/
