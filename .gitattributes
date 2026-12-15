@@ -1,0 +1,9 @@
+# 统一换行符，避免 macOS 与 Windows 之间产生无意义的全文件 diff
+* text=auto eol=lf
+
+# 二进制
+*.png binary
+*.jpg binary
+*.pdf binary
+*.xlsx binary
+*.csv text eol=lf
