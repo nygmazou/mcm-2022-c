@@ -6,4 +6,7 @@
 *.jpg binary
 *.pdf binary
 *.xlsx binary
-*.csv text eol=lf
+
+# 数据文件必须是官方发布的原始字节，禁止任何换行符转换
+# COMAP 的 CSV 是 CRLF，若被规范化成 LF 就无法用哈希验证来源
+*.csv -text
